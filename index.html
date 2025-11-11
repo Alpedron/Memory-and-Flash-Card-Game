@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  	<title>Card Game - Project 3 by Adrianna Pedron</title>
+  	<link rel="stylesheet" href="styles/main.css" />
+</head>
+<body id="game-container">
+	<!--game mode toggle-->
+	<h1><span id="mode-status"></span></h1>
+	<button id="game-toggle">Switch to Flash Game Mode</button>
+
+	<!--Memory Card Game Mode-->
+	<section id="memory-game">
+		<h2>Gundam Memory Cards</h2>
+		<div class="grid-container"></div>
+			<p>Moves: <span class="score"></span></p>
+		<div class="actions">
+			<button onclick="restart()">Restart</button>
+		</div>
+	</section>
+
+	<!-- Flashcard Game Mode-->
+	<section id="flash-game">
+		<h2>Korean Alphabet / Hangul Flashcards</h2>
+		<div id="flash-stage" aria-live="polite">
+			<div id="progress-display"></div>
+			<button id="prev-card" class="arrow-btn" aria-label="Previous card">◀</button>
+			<div class="flashcard-container">
+				<div class="card" id="flash-card">
+					<div class="card__inner">
+						<div class="card__face card__face--front"></div>
+						<div class="card__face card__face--back"></div>
+					</div>
+				</div>
+			</div>
+			<button id="next-card" class="arrow-btn" aria-label="Next card">▶</button>
+		</div>
+
+		<!-- Control Buttons for flashcards -->
+		<div class="controls">
+			<button id="flipBtn">Flip</button>
+			<button id="gotItBtn">Got It</button>
+			<button id="againBtn">Again</button>
+		</div>
+	</section>
+
+	<script src="js/app.js"></script>
+</body>
+</html>

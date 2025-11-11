@@ -1,0 +1,26 @@
+[
+    {
+        "image": "assets/g01_banshee.png",
+        "name": "banshee"
+    },
+    {
+        "image": "assets/g02_sinanju.png",
+        "name": "sinanju"
+    },
+    {
+        "image": "assets/g03_zaku.png",
+        "name": "zaku"
+    },
+    {
+        "image": "assets/g04_rx78-2.png",
+        "name": "rx 78-2"
+    },
+    {
+        "image": "assets/g05_unicorn.png",
+        "name": "unicorn"
+    },
+    {
+        "image": "assets/g06_nu.png",
+        "name": "V gundam"
+    }
+]
